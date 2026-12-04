@@ -8,3 +8,6 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Jupyter
+src/next_word_nn/.ipynb_checkpoints/NN_NextWord_Companion_Fall2026_V2_struggle-checkpoint.ipynb
